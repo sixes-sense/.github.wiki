@@ -6,3 +6,5 @@
 
 ## 기능 설명
 [컨텍스트별 기능](https://github.com/sixes-sense/.github/wiki/%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%B3%84-%EA%B8%B0%EB%8A%A5)
+
+## 트러블 슈팅
